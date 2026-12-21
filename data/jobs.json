@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-20T10:30:07.096Z",
+ "generatedAt": "2026-12-21T12:27:42.619Z",
  "studiosChecked": 33,
  "studiosOk": 33,
  "boards": [
   "JobsPipe"
  ],
- "jobspipeSince": "2026-12-20 09:29:35",
+ "jobspipeSince": "2026-12-21 11:27:09",
  "jobspipeCredits": 682,
  "jobs": [
   {
@@ -3100,44 +3100,6 @@
   },
   {
    "id": "158",
-   "title": "Lead 3D Artist",
-   "studio": "TINK TEAM LTD.",
-   "industry": "Games",
-   "location": "London Area, United Kingdom",
-   "region": "UK",
-   "mode": "Not stated",
-   "type": "Part-time",
-   "disc": "Generalist",
-   "level": "Lead",
-   "salary": null,
-   "posted": "2026-11-06T00:00:00.000Z",
-   "url": "https://uk.linkedin.com/jobs/view/lead-3d-artist-at-tink-team-ltd-4488135967",
-   "source": "jobspipe",
-   "via": "LinkedIn",
-   "recruiter": false,
-   "desc": "Platform: PC / Steam\n\nEngine: Unity\n\nAvailability: Full-time or Part-time (Remote)\n\nAbout Us\n\nWe are TINK TEAM LTD, a UK-based technology company and independent game development studio.\n\nWe are currently developing multiple Mobile-Ready PC game projects in parallel, with a strong focus on high-quality 3D gameplay, scalable production pipelines, and modern Unity workflows.\n\nEach project is led by a dedicated Senior 3D Artist, responsible for defining and executing the visual direction.\n\nQuick Note About Compensation\n\nThis role operates on a revenue-share basis rather than a fixed monthly salary.\n\nWe are a small, independent studio currently developing our first PC titles for Steam, and we follow a simple, transparent model:\n\nYou contribute to the project →\n\nOnce the game launches →\n\nYou receive your agreed share of the revenue\n\nThis is not a co-founder position and does not include large"
-  },
-  {
-   "id": "159",
-   "title": "3D Animator – Wildlife Cinematic Short",
-   "studio": "Twine",
-   "industry": "Other",
-   "location": "United Kingdom",
-   "region": "UK",
-   "mode": "Not stated",
-   "type": "Contract",
-   "disc": "Animation",
-   "level": "Mid",
-   "salary": null,
-   "posted": "2026-11-06T00:00:00.000Z",
-   "url": "https://uk.linkedin.com/jobs/view/3d-animator-%E2%80%93-wildlife-cinematic-short-at-twine-4486274006",
-   "source": "jobspipe",
-   "via": "LinkedIn",
-   "recruiter": false,
-   "desc": "Bring a dramatic wildlife story to life as a 3D Animator, creating a 60-second cinematic animation for vertical short-form platforms such as YouTube Shorts, TikTok, and Facebook Reels. The project centers on a fire ant colony facing rising floodwaters, showcasing their survival instincts as they form a living raft to protect their queen and young. The animation should feature stylized visuals, believable ant behavior, and a polished, suspenseful narrative arc. Cinematic camera movement, dynamic close-ups, and fast-paced editing are essential to capture viewers’ attention and deliver a compelling story in a 9:16 format. Suitable ant models may be provided or sourced to streamline production.\n\nDeliverables\n\n- Produce a 60-second stylized 3D animation in 9:16 vertical format, optimized for short-form platforms.\n\n- Animate multiple ants efficiently using reusable or duplicated models.\n\n- Int"
-  },
-  {
-   "id": "160",
    "title": "CG Supervisor",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3156,7 +3118,7 @@
    "desc": "What you will do\n• Work closely with the VFX Supervisor, producers, artists, and other relevant departments to create high-quality visual effects;\n• Provide clear guidance to all CG departments, set specific goals, and monitor processes, progress, and results;\n• Clearly communicate R&D and pipeline requirements to developers;\n• Determine, adjust, and maintain the most effective and efficient technical approach and workflow possible;\n• In collaboration with CG department management, participate in the design and implementation of the technical and artistic pipeline, as well as the development of the production flow, while ensuring that the tools used fully meet the needs of the project;\n• Coach Technical Directors (TDs) in solving day-to-day problems and anticipate potential pipeline tool issues before they affect production;\n• Ensure deadlines are met and that each department performs th"
   },
   {
-   "id": "161",
+   "id": "159",
    "title": "Superviseur·e CG  - Hybride VFX",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3175,7 +3137,7 @@
    "desc": "Ce que vous ferez\n• Travailler en étroite collaboration avec le ou la Superviseur·e VFX, les producteurs, les artistes et les autres départements concernés afin de créer des effets visuels de haute qualité ;\n• Fournir des directives claires à tous les départements CG, fixer des objectifs précis et assurer le suivi des processus, de la progression et des résultats ;\n• Informer clairement les développeurs des besoins en R&D et en pipeline ;\n• Déterminer, ajuster et maintenir l’approche technique et le flux de travail les plus efficaces et efficients possibles ;\n• En collaboration avec la direction du département CG, participer à la conception et à la mise en œuvre du pipeline technique et artistique, ainsi qu’à l’élaboration du flux de production, tout en veillant à ce que les outils utilisés répondent pleinement aux besoins du projet;\n• Encadrer les Directeurs Techniques (TD) dans la réso"
   },
   {
-   "id": "162",
+   "id": "160",
    "title": "Art Director",
    "studio": "Epic Games",
    "industry": "Games",
@@ -3200,7 +3162,7 @@
    "desc": "WHAT MAKES US EPIC?\nAt the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating.\nBeing Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development.\nART\nWhat We Do\nPush your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire.\nWhat You'll Do\nEpic is looking for a seasoned Art Director to join our growing team on Fortnite. This Art Director will lead and collaborate with multidisciplinary artists, engineers, and designers to help create the future "
   },
   {
-   "id": "163",
+   "id": "161",
    "title": "Art Director",
    "studio": "Epic Games",
    "industry": "Games",
@@ -3219,7 +3181,7 @@
    "desc": "WHAT MAKES US EPIC?\nAt the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating.\nBeing Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development.\nART\nWhat We Do\nPush your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire.\nWhat You'll Do\nEpic is looking for a seasoned Art Director to join our growing team on Fortnite. This Art Director will lead and collaborate with multidisciplinary artists, engineers, and designers to help create the future "
   },
   {
-   "id": "164",
+   "id": "162",
    "title": "Animateur technique senior / Senior Technical Animator",
    "studio": "People Can Fly",
    "industry": "Games",
@@ -3238,7 +3200,7 @@
    "desc": "• Establish and maintain the production and software pipeline and meet deadlines in collaboration with the Lead.\n• Creating high quality characters, creatures and props rigging and skinning suitable technically to project the desired universe.\n• Autonomously Implementing rigging for characters in Maya including cloth, physics and hair setups.\n• Work closely with modelers and animators to ensure a smooth development pipeline that delivers high quality assets.\n• Create new riggings\n• Create retargeting systems/tools for old rigging to new rigging.\n• Share ownership of pipeline tools and working with engine and project leads on continuous improvement of those engine tools.\n• Support the team regarding the technical ownership of the team’s output in providing clean assets or code within established systems and requirements.\n• Providing R&D projects, pipeline and workflow improvements and pro"
   },
   {
-   "id": "165",
+   "id": "163",
    "title": "Technical Animation Director (F/H/NB) [AAA Project]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3257,7 +3219,7 @@
    "desc": "Directement sous la responsabilité du Technical Director Pipeline, le ou la titulaire de ce poste est responsable de déterminer, de préparer et d'adapter les outils qui devront être utilisés en cours de production du côté Animation, Graph d’Animation (behavior tree).\nResponsabilités :\n• Vous définirez les chantiers et améliorations à apporter au pipeline existant ( Animation Ingame, Ragdoll, Facial, Rig, Motion Capture, Cinématiques..)\n• Développer ou trouver les meilleurs outils et méthodes possibles dans le but d’améliorer et faciliter le travail des animateurs sur tout les sujets relatifs à l'animation (chara mais aussi gear) .\n• Optimiser le graph d’animation et l’architecture\n• Supporter l’équipe animation au quotidien pour résoudre leurs problématiques techniques et les aider à prendre des décisions pour optimiser les graph d’animations ingame.\n• Garant.e Technique du respect des c"
   },
   {
-   "id": "166",
+   "id": "164",
    "title": "Art Director [Art Team]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3276,7 +3238,7 @@
    "desc": "About the Role\nThe Art Director plays a pivotal role in shaping and maintaining the visual identity of the game. This position ensures that all artistic elements meet the highest standards of quality and consistency while aligning with the game’s technical requirements. Acting as a creative visionary and strategic leader, the Art Director guides a specific art team (e.g. concept, visual effects), fosters innovation, and drives collaboration across disciplines. By setting clear artistic benchmarks and introducing cutting-edge practices, the Art Director transforms ideas into visually compelling experiences that resonate with players and elevate the overall production value.\nWhat you‘l'l’do\nArt Direction & Visual Benchmark\n• Understand and apply the art direction of the project, communicate the artistic vision and style guide to the local team.\n• Ensure consistency of visual identity acros"
   },
   {
-   "id": "167",
+   "id": "165",
    "title": "Senior VFX Artist [Tom Clancy's The Division 3]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3295,7 +3257,7 @@
    "desc": "Before applying, please ensure you meet below eligibility criteria:\n• Be employed on a permanent or fixed-term contract\n• You need to have spent at least 1 year in your current role at Ubisoft\n• Be eligible and willing to work where the position is located and in accordance with local legal guidelines.\nIn 2023, it was announced that Massive Entertainment is leading the development of Tom Clancy's The Division 3. While we cannot unveil any details about the third entry in the series at this time, we are actively recruiting for the project.\nWe are looking for a Senior VFX Artist with a strong technical skill-set and drive, to join our team. You'll be responsible for creating astonishing visual effects aligned with the games artistic vision and utilizing the technical possibilities of our Snowdrop engine. You'll work closely with our Technical Art team, and other interdisciplinary peers.\nWh"
   },
   {
-   "id": "168",
+   "id": "166",
    "title": "Gameplay Animation Director - Beyond Good & Evil 2 - H/F/NB",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3314,7 +3276,7 @@
    "desc": "Beyond Good & Evil 2 est un jeu d'action aventure en monde ouvert qui se déroule dans un univers space opera captivant. C'est également la préquelle directe du grand classique de 2003 ! Grâce à l'avancée technologique apportée par notre moteur propriétaire Voyager, Beyond Good & Evil 2 souhaite proposer une expérience organique et sans interruption d'exploration et de piraterie de l'espace à l'échelle d'un système solaire, dans lequel on pourra retrouver des lieux exotiques, des personnages hauts en couleur, et de nombreux mystères à découvrir en solo ou avec des amis. Si vous êtes à la recherche d'une aventure unique, rejoignez notre équipe pour nous aider à créer Système 3 !\nNous cherchons notre futur.e Gameplay Animation Director qui va définir et incarner la vision animation gameplay du projet .\nCe que tu feras\nTu travailleras en collaboration avec le Directeur Créatif Fawzi Mesmar, "
   },
   {
-   "id": "169",
+   "id": "167",
    "title": "Animation Director [Rainbow Six]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3333,7 +3295,7 @@
    "desc": "About the role\nAs Animation Director, you will be responsible for the animation content for an entire project, including gameplay animations and cinematics. You will also ensure all the visual elements are credible and aligned with the overall game vision to maximize the player’s experience. This position is based in Shanghai.\n作为动画总监，您将全面负责项目中的动画内容，包括游戏动画与过场动画。您还需确保所有视觉元素真实可信，并与整体游戏愿景保持一致，从而最大化玩家的游戏体验。该职位位于上海。\nWhat you will do\n• Set out the animation artistic vision for the game & cinematic based on the creative direction by gathering and developing visual concepts and references, in close collaboration with the Creative Director and the Art Director\n• Communicate expectations of the artistic vision to the team in regards to quality and content through appropriate visual references and documents (movies, series, other video games, design documents) describing the artistic direction\n• Sup"
   },
   {
-   "id": "170",
+   "id": "168",
    "title": "Lead Animator",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3352,7 +3314,7 @@
    "desc": "What you will do\n• Be responsible for managing the production and delivery of all animation.\n• Organise and supervise animators, to prioritise and deliver upon requirements, and ensure the efficient and timely delivery of high quality assets.\n• Maintain effective relationships with our outsource partners.\n• Identify and resolve risks to both the project and outsource pipeline.\n• Planning and scheduling of animation tasks.\n• Troubleshooting and solve animation issues with all departments\n• Collaborate with the Art Director to verify in-game animation quality, consistency and iterate according to feedback.\n• Drive the development of rapid prototypes.\n• Work with Art, Tech, and Design to help define short and long-term objectives and establish workflows.\n• Provide mentorship and guidance to the animation team.\n• Manage the delicate balance between quality and delivering to aggressive deadli"
   },
   {
-   "id": "171",
+   "id": "169",
    "title": "Lead Level Artist - (F/H/NB) [AAA PROJECT]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3371,7 +3333,7 @@
    "desc": "Le ou la Lead Level Art est responsable de la qualité, de la cohérence et de l'exécution artistique des environnements produits par l'équipe World.\nRattaché.e au World Lead, il.elle organise, accompagne et fait progresser l'équipe Level Art afin de transformer la vision artistique, technique et gameplay en environnements lisibles, crédibles et techniquement maîtrisés.\nIl.elle travaille en partenariat étroit avec le Lead Level Design afin d'assurer une parfaite cohérence entre intentions de design, expérience de jeu et réalisation visuelle.\nIl.Elle collabore quotidiennement avec la Direction Technique afin d'intégrer les contraintes techniques, les outils de production et les méthodes permettant de garantir une production efficace et durable.\nAu-delà de son équipe, il.elle contribue activement aux décisions World et représente les enjeux artistiques auprès des autres disciplines du projet"
   },
   {
-   "id": "172",
+   "id": "170",
    "title": "3D AI Generalist - 6 Months Contract",
    "studio": "Rodeo FX",
    "industry": "Film & TV",
@@ -3390,7 +3352,7 @@
    "desc": "The Generative AI Artist creates images and sequences that support every stage of a project at Rodeo FX: visual direction, pitches, previs, IP development, and increasingly, final shots for broadcast. At Rodeo FX, AI is a creative tool in service of an artistic intention. It does not replace it.\nWithin the Toronto Ads, Post & AI department, this person works closely with our compositing, 3D, real-time, and art direction teams. Their role is to extend what these teams can do: explore more creative directions earlier and deliver imagery that holds up in production.\nThis is a hybrid role grounded in the realities of advertising production, requiring both a strong creative eye and technical rigor.\nKey Responsibilities\nMaster Your Craft\n• Build and maintain your own workflows in ComfyUI, combining multiple models based on the needs of each shot.\n• Train LoRAs on image and video models and pre"
   },
   {
-   "id": "173",
+   "id": "171",
    "title": "Freelance Senior Lighting Artist",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -3409,7 +3371,7 @@
    "desc": "The role\nAs a Freelance Senior Lighting artist, you’ll be working alongside our incredible 2D & 3D team in Mumbai. Lending your illumination skills and eye for mood setting to a variety of film and episodic productions. Whether it’s matching a plate, enhancing a LookDev or lighting a full CG shot, there’s plenty for you to sink your teeth into.\nKey skills\n• Industry standard software knowledge (Maya, Houdini, Arnold, Nuke…)\n• Understanding of VFX lighting principles.\n• A strong eye for detail, composition, colour and lighting.\n• Good knowledge of Shading networks and LookDev techniques.\nWhat happens next?\nIf you think Outpost sounds like a good fit for you, or you simply want to chat with someone about the role and our culture, get in touch today!\nEqual opportunities\nAt Outpost we believe that our strength lies in our differences. These help us to take different perspectives, challenge n"
   },
   {
-   "id": "174",
+   "id": "172",
    "title": "Senior Technical Artist",
    "studio": "Roblox",
    "industry": "Games",
@@ -3434,7 +3396,7 @@
    "desc": "Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators.\nAt Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there.\nA career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone.\nRoblox is building the future of user-generated content - a platform where millions of creators design immersive 3D world"
   },
   {
-   "id": "175",
+   "id": "173",
    "title": "Gameplay Animator",
    "studio": "2K",
    "industry": "Games",
@@ -3453,7 +3415,7 @@
    "desc": "Who We Are\nFounded in 2023, Small Axe Studios is 2K’s newest stand-alone studio, built to push the boundaries of game development and bring 2K’s next groundbreaking sports franchise to life. Headquartered in Burnaby, we are assembling a world-class team of visionaries, builders, and passionate gamers who thrive on creative collaboration, technical excellence, and bold ideas. At Small Axe Studios, we believe big things start with sharp focus—and we’re crafting an exceptional, player-first experience from the ground up. If you’re ready to tackle unique challenges, leave your mark on a brand-new IP, and help shape the future of interactive sports entertainment, we want you on our team!\nWhat We Need\nOur studio is looking for an experienced Gameplay Animator who has a high quality bar and a passion for replicating authentic sports behaviors. In this role, you will work closely with AI and Ani"
   },
   {
-   "id": "176",
+   "id": "174",
    "title": "Senior Character Artist",
    "studio": "Epic Games",
    "industry": "Games",
@@ -3478,7 +3440,7 @@
    "desc": "WHAT MAKES US EPIC?\nAt the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating.\nBeing Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development.\nART\nWhat We Do\nPush your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire.\nWhat You'll Do\nEpic Games is searching for experienced Character Artists to join our team working on Fortnite. In this role you will create top-quality characters for use in gameplay, cinematics, and marketing material. You "
   },
   {
-   "id": "177",
+   "id": "175",
    "title": "Senior Character Artist",
    "studio": "Epic Games",
    "industry": "Games",
@@ -3497,7 +3459,7 @@
    "desc": "WHAT MAKES US EPIC?\nAt the core of Epic’s success are talented, passionate people. Epic prides itself on creating a collaborative, welcoming, and creative environment. Whether it’s building award-winning games or crafting engine technology that enables others to make visually stunning interactive experiences, we’re always innovating.\nBeing Epic means being a part of a team that continually strives to do right by our community and users. We’re constantly innovating to raise the bar of engine and game development.\nART\nWhat We Do\nPush your artistic talent to the limit on a team of world-class environment, character and concept artists who strive to innovate and inspire.\nWhat You'll Do\nEpic Games is searching for experienced Character Artists to join our team working on Fortnite. In this role you will create top-quality characters for use in gameplay, cinematics, and marketing material. You "
   },
   {
-   "id": "178",
+   "id": "176",
    "title": "Senior Gameplay Animator",
    "studio": "People Can Fly",
    "industry": "Games",
@@ -3516,7 +3478,7 @@
    "desc": "• Follow the established vision of the game’s story and gameplay in the process of animation creation.\n• Creating high-quality content utilizing both hand key animation and motion capture data.\n• Develop animations that support gameplay and visuals.\n• Implement and iterate on animation assets in-game.\n• Collaborate with the team to create dynamic, player-centric experience.\n• Troubleshoot and solve animation issues with all departments.\n• Occasionally support Lead in recruitment projects with HR collaboration.\n• Work with Game Design to prototype new archetypes.\n• Work with motion capturing (i.e. building shot lists, being a part of the shoots to direct actors).\n• Occasionally support new hires onboarding process.\n• Typically 5+ years’ professional experience as an animator in games .\n• Good understanding and feeling of animation principles – timing, weight and staging\n• Great ability to"
   },
   {
-   "id": "179",
+   "id": "177",
    "title": "Associate Art Director",
    "studio": "Scopely",
    "industry": "Games",
@@ -3535,7 +3497,7 @@
    "desc": "Scopely is looking for an Associate Art Director to join our art team. Working with the Senior Art Director and creative leadership, you’ll help shape the game’s visual identity and guide art from early development through delivery.\nThis role focuses on creative direction, visual judgment, and alignment across disciplines. You’ll translate the artistic vision into clear briefs, references, reviews, and actionable feedback. You’ll also contribute hands-on in at least one art discipline, moving between high-level direction and detailed critique, paintovers, or blockouts.\nWhat You Will Do\n• Partner with the Senior Art Director and creative leadership to define the game’s visual identity, principles, style guides, briefs, references, and quality standards.\n• Align art disciplines and partner teams around shared goals, dependencies, handoffs, and decisions. Lead visual reviews, critiques, kic"
   },
   {
-   "id": "180",
+   "id": "178",
    "title": "Associate Art Director",
    "studio": "Scopely",
    "industry": "Games",
@@ -3560,7 +3522,7 @@
    "desc": "Scopely is looking for an Associate Art Director to join our art team. Working with the Senior Art Director and creative leadership, you’ll help shape the game’s visual identity and guide art from early development through delivery.\nThis role focuses on creative direction, visual judgment, and alignment across disciplines. You’ll translate the artistic vision into clear briefs, references, reviews, and actionable feedback. You’ll also contribute hands-on in at least one art discipline, moving between high-level direction and detailed critique, paintovers, or blockouts.\nWhat You Will Do\n• Partner with the Senior Art Director and creative leadership to define the game’s visual identity, principles, style guides, briefs, references, and quality standards.\n• Align art disciplines and partner teams around shared goals, dependencies, handoffs, and decisions. Lead visual reviews, critiques, kic"
   },
   {
-   "id": "181",
+   "id": "179",
    "title": "Senior Visual Design Artist - League of Legends: Wild Rift",
    "studio": "Riot Games",
    "industry": "Games",
@@ -3579,7 +3541,7 @@
    "desc": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played video game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the player experience.\nWe’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to experiment, and who have a healthy disregard for constraints.\nThat's where you come in.\nAs a Senior Visual Design Artist on the global Publishing team for League of Legends: Wild Rift , you will help introduce th"
   },
   {
-   "id": "182",
+   "id": "180",
    "title": "Animateur(-trice) de jouabilité sénior(e) / Senior Gameplay Animator - Remote",
    "studio": "People Can Fly",
    "industry": "Games",
@@ -3598,7 +3560,7 @@
    "desc": "• Suivre la vision établie de l’histoire et du jeu dans la création des animations.\n• Créer du contenu de haute qualité en utilisant à la fois des animations Handkey et des données de capture de mouvement.\n• Développer des animations qui soutiennent le déroulement du jeu et les éléments visuels.\n• Mettre en œuvre et itérer les éléments d’animation dans le jeu.\n• Collaborer avec l’équipe pour créer une expérience dynamique centrée sur le joueur.\n• Organiser et hiérarchiser les tâches d’animation.\n• Solliciter des commentaires et des directives après autoexamen.\n• Vous travaillerez également dans notre studio de capture de mouvement interne.\n---------------------------------------------------------------------------------------------\n• Follow the established vision of game’s story and gameplay in process of animation creation\n• Creating high quality content utilizing both hand key animatio"
   },
   {
-   "id": "183",
+   "id": "181",
    "title": "Senior Gameplay Animator [Tom Clancy's The Division 3]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3617,7 +3579,7 @@
    "desc": "At Massive, animation plays a critical role in defining how players experience our world, from traversal and combat to character personality and storytelling. As a Senior Gameplay Animator, you'll work at the intersection of animation, technology, and gameplay to create responsive, immersive, and believable character experiences.\nWorking closely with Design, Code, Technical Animation, and Technical Art, you'll help develop animation systems and content that bring our characters to life while contributing to the quality, direction, and evolution of animation across the project.\nWhat You'll Do\n• Create high-quality gameplay animation using both motion capture and keyframe techniques.\n• Build, implement, and maintain gameplay animation systems in Snowdrop.\n• Partner with Design, Code, Technical Animation, and Technical Art to deliver compelling gameplay experiences.\n• Drive animation featur"
   },
   {
-   "id": "184",
+   "id": "182",
    "title": "Creature Effects Artist - Senior",
    "studio": "Rodeo FX",
    "industry": "Film & TV",
@@ -3636,7 +3598,7 @@
    "desc": "The Creature Effects Artist is responsible for creating believable and photo-realistic simulations and deformations for creatures and characters across our projects. Working closely with leads, supervisors, and colleagues from other departments, they develop robust setups for hair, fur, clothing, feathers, muscles, and skin, while meeting creative, technical, and production requirements. They contribute to the quality of final deliverables, the evolution of department tools, and the continuous improvement of the pipeline.\nKey Responsibilities:\nMaster your the craft\n• Create simulation setups for hair, fur, feathers, fabrics, muscles, skin, and other organic materials, tailored to the specific needs of shots or characters.\n• Launch and adjust simulations based on feedback received during dailies or internal reviews.\n• Perform shot modeling passes to support deformation or simulation.\n• Ma"
   },
   {
-   "id": "185",
+   "id": "183",
    "title": "3D Character Artist (Contract)",
    "studio": "Riot Games",
    "industry": "Games",
@@ -3655,7 +3617,7 @@
    "desc": "岗位职责\n• 负责游戏内环境与场景的地编美术工作，根据策划及视觉需求搭建高品质关卡与环境氛围；\n• 整合和运用现有美术资源，合理摆放场景物件，营造具有代入感和表现力的游戏空间；\n• 优化场景资源，提升性能并保证美术品质，协助完成部分工具的简单制作或流程优化；\n• 与策划、美术、程序等多岗位协作，保障场景相关需求高效落地和完整呈现；\n• 关注游戏体验与美术效果，根据测试与反馈持续优化场景表现；\n• 跟踪行业美术发展趋势，积极总结和沉淀优秀的地编方法与流程。\n任职要求\n• 本科及以上学历，2年以上游戏项目环境美术/场景地编相关工作经验；\n• 拥有至少半年以上Unreal Engine 5（UE5）项目场景搭建及资源整合经验，能独立完成场景布局和氛围营造；\n• 精通常用3D建模/贴图工具（如3ds Max、Maya、Blender、Substance等），具备美术基础和空间构成能力；\n• 熟悉主流引擎（如Unity等）环境搭建及资源整合流程者优先；\n• 有性能优化意识，能根据需求调整资源以提升交付品质和运行效率；\n• 具备良好沟通和协作能力，能高效协同多岗位共同推进项目目标；\n• 关注美术趋势，具备持续学习与自我驱动力。\n加分项\n• 拥有一年以上Unreal Engine 5（UE5）项目场景地编经验或参与过UE5大型游戏项目者加分；\n• 熟悉PBR流程、地编工具或关卡编辑器，有相关插件或工具开发经验；\n• **英语口语流利，能阅读或编写英文技术文档。**\n用工性质：与专业人事服务公司FESCO Adecco签订劳动合同\n#LI-DNP"
   },
   {
-   "id": "186",
+   "id": "184",
    "title": "シニア3D背景アーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -3674,7 +3636,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるシニア3D 背景アーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発における背景デザインや3D背景モデリングの業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• プランナー・プログラマと連携してゲームデザインに則した背景の考案及び制作\n• 3D背景モデル制作(モデリング・スカルプト・テクスチャリング・セットアップなど)\n• 3D背景制作におけるテクニカルサポート業務\n🤹 求めるスキル 🤹\n• 3D背景モデリングの制作工程の中で特化した技術や知識をお持ちの方\n⭐ 必須条件 ⭐\n• ゲーム業界において7年以上の背景モデリングの経験をお持ちの方\n• Maya、Zbrush、Substance Painter、Houdiniなど複数のDCC使用経験をお持ちの方\n• UnityやUnrealエンジンを使用しての背景モデリングの経験をお持ちの方\n• シェーダーやスクリプトの知識を有する方\n• 3DCGのハイエンドグラフィックに関する知識をお持ちの方\n👍 歓迎条件 👍\n• 英語の理解力、英語が必要とされる制作現場においての経験をお持ちの方\n• プロジェクト内のリーダー経験、管理などを行った実績をお持ちの方\n• 外部会社との折衝、管理などの経験をお持ちの方\n• ワールドワイドで3Dモデラーとして活躍したい方\n選考の流れ🈸⚙️😊\n① 書類選考: すべての応募者の履歴書を2週間以内に審査します。プロフィールが要件に合致する場合、その結果に基づいて、初回面接の日程をご連絡いたします。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を"
   },
   {
-   "id": "187",
+   "id": "185",
    "title": "Manager, 3D Character Art, Skins – League of Legends",
    "studio": "Riot Games",
    "industry": "Games",
@@ -3693,7 +3655,7 @@
    "desc": "Riot Games was founded on the principle that putting players first leads to the exceptional. In 2009, we released League of Legends - today, millions log in every month. As we expand our global content, the Singapore Studio plays a key role in developing League ’s cosmetics in partnership with Riot LA, maintaining craft quality and consistency across regions.\nWe’re looking for a Manager, 3D Character Art, Skins – League of Legends who is a humble yet confident craft leader, passionate about stylized art, champion fantasy, and visual storytelling through form, color, and material detail. You’ll lead and mentor 3D artists, guide craft quality for cosmetic skins, and collaborate with Riot LA partners to ensure every asset meets League’s world class standard for clarity, style, and player delight.\nResponsibilities:\n• Lead and mentor a team of 3D artists, providing clear feedback, guidance, a"
   },
   {
-   "id": "188",
+   "id": "186",
    "title": "Senior VFX Artist [Tom Clancy's The Division 3]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3712,7 +3674,7 @@
    "desc": "In 2023, it was announced that Massive Entertainment is leading the development of Tom Clancy's The Division 3. While we cannot unveil any details about the third entry in the series at this time, we are actively recruiting for the project.\nWe are looking for a Senior VFX Artist with a strong technical skill-set and drive, to join our team. You'll be responsible for creating astonishing visual effects aligned with the games artistic vision and utilizing the technical possibilities of our Snowdrop engine. You'll work closely with our Technical Art team, and other interdisciplinary peers.\nWhat you'll do\n• Producing realistic looking visual effects\n• Planning, estimating and prioritizing your tasks\n• Optimizing workflows and maintaining a balance between quality and performance\n• Building relationships with Artists, Designers, Technical Artists and Programmers to facilitate effective collab"
   },
   {
-   "id": "189",
+   "id": "187",
    "title": "Environment Artist",
    "studio": "Rebellion",
    "industry": "Games",
@@ -3731,7 +3693,7 @@
    "desc": "We want you to #JOINTHEREBELLION!\nFor 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd.\nWe are seeking a passionate and driven Environment Artist to help elevate the visuals of an exciting unannounced game - this is your chance to join a studio famous for the Sniper Elite series, and fresh off the success of Atomfall, our biggest game launch to date.\nYour role is to create both props and environments in a realistic art style for one of our unannounced projects.\nAs a mid-level environment artist you will have ownership of not only props, but also entire levels, working alongside level designers and tech artis"
   },
   {
-   "id": "190",
+   "id": "188",
    "title": "Senior Character Artist",
    "studio": "Rebellion",
    "industry": "Games",
@@ -3750,7 +3712,7 @@
    "desc": "We want you to #JOINTHEREBELLION!\nFor 30 years we’ve been independently developing and publishing incredible video games at our multiple studios founded by Jason & Chris Kingsley, but Rebellion is more than just games. We have our own film studio, we create board games, publish books, and through 2000AD, publish comics and graphic novels such as the amazing Judge Dredd.\nWe are looking for an experienced Senior Character Artist to join our passionate Art department to work on an upcoming 3rd person tactical shooter.\nYou will play a key role in the team producing high-quality character models for the project and ensure that the integration of the work is in line with the technical constraints and artistic direction.\nYou will be working within an experienced team with a proven record of delivering quality products. The ideal candidate should demonstrate an exceptional eye for detail, creati"
   },
   {
-   "id": "191",
+   "id": "189",
    "title": "Associate Lead Cinematic Artist",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -3769,7 +3731,7 @@
    "desc": "With multiple awards to our name, Larian Studios has proven that we’re dedicated to delivering high-quality role-playing games As we move on to new projects, the studio that brought you Baldur’s Gate 3 & Divinity: Original Sin 2 is looking for an Associate Lead Cinematic Artist to join the team and help us in crafting the high calibre games our fans have come to expect.\n\n\nResponsibilities\n• Author realtime cinematics and interactive dialog sequences in our proprietary engine\n• Develop junior talent through artistic feedback sessions and performance review cycles\n• Develop and enforce standard practices for an evolving pipeline and toolset\n• Design features to keep our workflows and technology on the competitive edge\n\nRequirements\n• The ideal candidate would have 3+ years in an artistic role with a focus on visual storytelling either in games or animation\n• A strong sense of cameras, stag"
   },
   {
-   "id": "192",
+   "id": "190",
    "title": "Senior Technical Animator",
    "studio": "People Can Fly",
    "industry": "Games",
@@ -3788,7 +3750,7 @@
    "desc": "• Establish and maintain the production and software pipeline and meet deadlines in collaboration with the Lead.\n• Creating high quality characters, creatures and props rigging and skinning suitable technically to project the desired universe.\n• Autonomously Implementing rigging for characters in Maya including cloth, physics and hair setups.\n• Work closely with modelers and animators to ensure a smooth development pipeline that delivers high quality assets.\n• Create new riggings\n• Create retargeting systems/tools for old rigging to new rigging.\n• Share ownership of pipeline tools and working with engine and project leads on continuous improvement of those engine tools.\n• Support the team regarding the technical ownership of the team’s output in providing clean assets or code within established systems and requirements.\n• Providing R&D projects, pipeline and workflow improvements and pro"
   },
   {
-   "id": "193",
+   "id": "191",
    "title": "3D 背景アーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -3807,7 +3769,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わる3D 背景アーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発における背景デザインや3D背景モデリングの業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• プランナー・プログラマと連携してゲームデザインに則した背景の考案及び制作\n• 3D背景モデル制作(モデリング・スカルプト・テクスチャリング・セットアップなど)\n• 3D背景制作におけるテクニカルサポート業務\n🤹 求めるスキル 🤹\n• 3D背景モデリングの制作工程の中で特化した技術や知識をお持ちの方\n⭐ 必須条件 ⭐\n• Maya、Zbrush、Substance Painter、Houdiniなど複数のDCC使用経験をお持ちの方\n• UnityやUnrealエンジンを使用しての背景モデリングの経験をお持ちの方\n• シェーダーやスクリプトの知識を有する方\n• 3DCGのハイエンドグラフィックに関する知識をお持ちの方\n👍 歓迎条件 👍\n• 英語の理解力、英語が必要とされる制作現場においての経験をお持ちの方\n• プロジェクト内のリーダー経験、管理などを行った実績をお持ちの方\n• 外部会社との折衝、管理などの経験をお持ちの方\n• ワールドワイドで3Dモデラーとして活躍したい方\n選考の流れ🈸⚙️😊\n① 書類選考: すべての応募者の履歴書を2週間以内に審査します。プロフィールが要件に合致する場合、その結果に基づいて、初回面接の日程をご連絡いたします。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を実施します。また、私たちのビジョンや価値観を共有する時間も大切にしていま"
   },
   {
-   "id": "194",
+   "id": "192",
    "title": "Art Director",
    "studio": "Scopely",
    "industry": "Games",
@@ -3826,7 +3788,7 @@
    "desc": "Scopely is looking for an Art Director to join an unannounced title based in our Shanghai office (5 days in the office).\nAt Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily.\nWe are in the early stages of development on an ambitious mobile game in China, and we’re assembling a team of passionate game makers to craft unforgettable characters and immersive adventures that players will love.\nWhat You Will Do\n• Partner with the Global Sr. Art Director to execute the visual vision and quality standards for mobile game features, events, and content.\n• Lead the artistic develo"
   },
   {
-   "id": "195",
+   "id": "193",
    "title": "Lead Game Capture Artist",
    "studio": "Scopely",
    "industry": "Games",
@@ -3845,7 +3807,7 @@
    "desc": "Scopely is looking for a Lead Game Capture Artist to join our Marketing Creative Services team, Flamed, in our Barcelona office on a hybrid basis. (3 days a week)\nAt Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily.\nWe are the in-house creative agency, Flamed, an International multidisciplinary team. We build thousands of creatives every year to support all Scopely games Marketing needs worldwide. You will primarily work on MONOPOLY GO! , one of the top mobile games on the market, and may also support other IPs in our extensive portfolio as needed..\nWhat you will do:\n•"
   },
   {
-   "id": "196",
+   "id": "194",
    "title": "[PUBG Franchise] Art Director (10년 이상)",
    "studio": "Krafton",
    "industry": "Games",
@@ -3864,7 +3826,7 @@
    "desc": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다.\n예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다.\nWe pioneer the path to players' dreams.\nWith bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe.\n우리 팀(프로젝트)을 소개합니다.\n• PUBG IP를 기반으로 신작 및 transmedia 확장 프로젝트의 비주얼 방향성을 수립하고, IP 전반의 visual foundation을 체계화하며, 내부 및 외부 제작을 전략적으로 리딩하는 조직입니다.\n• 단순 제작 조직이 아니라, IP Visual Core 및 세계관 고도화 / Franchise 확장을 위한 장기적 visual system 구축 / 외부 파트너 및 스튜디오 협업 관리 / 병렬 프로젝트 대응 및 QC 체계 확립을 담당하는 전략 실행 조직입니다.\n우리 팀과 함께할 미션을 소개합니다.\nPUBG IP Universe의 core visual foundation 및 세계관 고도화를 리딩하며, 동시에 외부 제작 및 병렬 프로젝트 대응을 매니징합니다. 비주얼 기준을 정의하고 문서화하며, 내외부 제작 파트너가 동일한 방향성과 품질 기준으로 실행할 수 있도록 alignment와 QC 체계를 구축하고 운영합니다. 본 포지션은 최종 Art Director의 방향성과 승인 하에 운영되며, IP 기준 생산과 외부 실행 운영 기능을 분담하여 프로젝트 속도와 일관성을 강화합니다.\n• PUBG IP Universe의 core visual boundaries 정의 및 Visual Foundation 고도화\n"
   },
   {
-   "id": "197",
+   "id": "195",
    "title": "Technical Animation Director (F/M/NB) [AAA Project]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3883,7 +3845,7 @@
    "desc": "Directly reporting to the Technical Director, Pipeline , the person in this role is responsible for identifying, preparing, and adapting the tools that will be used throughout production on the Animation side, including Animation Graphs (behavior trees) .\nResponsibilities\n• Define workstreams and improvements to be made to the existing pipeline (In-Game Animation, Ragdoll, Facial Animation, Rigging, Motion Capture, Cinematics, etc.).\n• Develop or identify the best possible tools and methods to improve and streamline the work of animators across all animation-related topics (characters as well as gear/equipment).\n• Optimize animation graphs and their underlying architecture.\n• Provide daily support to the animation team by resolving technical issues and helping them make decisions to optimize in-game animation graphs.\n• Act as the technical owner for compliance with constraints establishe"
   },
   {
-   "id": "198",
+   "id": "196",
    "title": "Lead Level Artist (F/M/NB) [AAA Project]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -3902,7 +3864,7 @@
    "desc": "The Lead Level Artist is responsible for the quality, consistency, and artistic execution of the environments produced by the World team.\nReporting to the World Lead, he or she organizes, supports, and guides the Level Art team to transform the artistic, technical, and gameplay vision into environments that are clear, believable, and technically sound.\nThey work in close partnership with the Lead Level Designer to ensure perfect alignment between design intent, gameplay experience, and visual execution.\nThey collaborate daily with the Technical Director to integrate technical constraints, production tools, and methods that ensure efficient and sustainable production.\nBeyond their own team, they actively contribute to World-related decisions and advocate for artistic considerations with other disciplines on the project.\nResponsibilities\nLevel Art Team management\n• Organize the work of the"
   },
   {
-   "id": "199",
+   "id": "197",
    "title": "Manager, VFX Art - VALORANT",
    "studio": "Riot Games",
    "industry": "Games",
@@ -3921,7 +3883,7 @@
    "desc": "Riot Games was established in 2006 by entrepreneurial gamers who believe that player-focused game development can result in great games. In 2009, Riot released its debut title League of Legends to critical and player acclaim. As the most played PC game in the world, over 100 million play every month. Players form the foundation of our community and it’s for them that we continue to evolve and improve the League of Legends experience.\nWe’re looking for humble but ambitious, razor-sharp professionals who can teach us a thing or two. We promise to return the favor. Like us, you take play seriously; you’re passionate about games. We embrace those who see things differently, aren’t afraid to experiment, and who have a healthy disregard for constraints.\nThat's where you come in.\nAs part of the Real-Time VFX team, you will work closely with a team of artists to deliver high quality premium cont"
   },
   {
-   "id": "200",
+   "id": "198",
    "title": "シニアエフェクトアーティスト (VFX)",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -3940,7 +3902,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるシニアエフェクトアーティスト (VFX) を募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発におけるエフェクトデザインやエフェクト制作の業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• プランナー・プログラマと連携してゲームデザインに則したエフェクト考案及び制作\n• エフェクト制作(シミュレーション・テクスチャリング・モデリング・セットアップなど)\n• エフェクト制作におけるテクニカルサポート業務\n⭐経験 ⭐\n• ゲーム開発のエフェクト制作経験が7年以上である方\n👍 歓迎条件 👍\n• エフェクトの制作工程の中で特化した技術や知識をお持ちの方\n• Houdini、Unreal (Niagara)、 Mayaなど複数のDCC使用経験をお持ちの方\n• UnityやUnrealエンジンを使用してのエフェクト制作の経験をお持ちの方\n• シェーダーやスクリプトの知識を有する方\n• プロジェクト内のリーダー経験、管理などを行った実績をお持ちの方\n• 英語の理解力、英語が必要とされる制作現場においての経験をお持ちの方\n• 3DCGのハイエンドグラフィックに関する知識をお持ちの方\n• 外部会社との折衝、管理などの経験をお持ちの方\n• ワールドワイドでエフェクトアーティストとして活躍したい方\n選考の流れ🈸⚙️😊\n① 書類選考: すべての応募者の履歴書を2週間以内に審査します。プロフィールが要件に合致する場合、その結果に基づいて、初回面接の日程をご連絡いたします。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を実施します。また、私たちのビジョ"
   },
   {
-   "id": "201",
+   "id": "199",
    "title": "エフェクトアーティスト (VFX)",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -3959,7 +3921,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるエフェクトアーティスト (VFX) を募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発におけるエフェクトデザインやエフェクト制作の業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• プランナー・プログラマと連携してゲームデザインに則したエフェクト考案及び制作\n• エフェクト制作(シミュレーション・テクスチャリング・モデリング・セットアップなど)\n• エフェクト制作におけるテクニカルサポート業務\n⭐経験 ⭐\n• ゲーム開発に限らずエフェクト制作経験が3年以上である方\n👍 歓迎条件 👍\n• エフェクトの制作工程の中で特化した技術や知識をお持ちの方\n• Houdini、Unreal (Niagara)、 Mayaなど複数のDCC使用経験をお持ちの方\n• UnityやUnrealエンジンを使用してのエフェクト制作の経験をお持ちの方\n• シェーダーやスクリプトの知識を有する方\n• プロジェクト内のリーダー経験、管理などを行った実績をお持ちの方\n• 英語の理解力、英語が必要とされる制作現場においての経験をお持ちの方\n• 3DCGのハイエンドグラフィックに関する知識をお持ちの方\n• 外部会社との折衝、管理などの経験をお持ちの方\n• ワールドワイドでエフェクトアーティストとして活躍したい方\n選考の流れ🈸⚙️😊\n① 書類選考: すべての応募者の履歴書を2週間以内に審査します。プロフィールが要件に合致する場合、その結果に基づいて、初回面接の日程をご連絡いたします。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を実施します。また、私たちのビジョ"
   },
   {
-   "id": "202",
+   "id": "200",
    "title": "シニアテクニカルアーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -3978,7 +3940,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるシニアテクニカルアーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発におけるエフェクトデザインやエフェクト制作の業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• プランナー・プログラマと連携してゲームデザインに則したエフェクト考案及び制作\n• エフェクト制作(シミュレーション・テクスチャリング・モデリング・セットアップなど)\n• エフェクト制作におけるテクニカルサポート業務\n⭐ 必須条件 ⭐\n• ゲーム開発のプログラミング、アート、ツール開発の分野で7年以上の実務経験があり、技術面での経験の豊富な方\n• DCCスクリプトのツールの作業経験のある方\n👍 歓迎条件 👍\n• Houdini上でVEXやPythonを使用してのアート制作経験がある、もしくはアート制作の効率化を行った事がある方\n• DCCのスクリプトを使用してアート制作経験がある、もしくはアート制作の効率化を行った事がある方\n• UnityやUnrealエンジンなどのゲームミドルウェア上でスクリプトを使用しグラフィックの制作に関連する業務を行った経験のある方\n選考の流れ🈸⚙️😊\n① 書類選考並びにオンライン選考につい: 応募いただいた方全員の履歴書を2週間以内に確認し、あなたのプロフィールが弊社の要件に一致する場合、テストと課題をお送りさせていただきます。その結果をもとに、再度ご連絡を差し上げ、一次面接の日程を調整させていただきます。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を実施します。また、私たちのビジョンや価値観を共有する時間も大切にしています"
   },
   {
-   "id": "203",
+   "id": "201",
    "title": "テクニカルアーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -3997,7 +3959,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるテクニカルアーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発におけるエフェクトデザインやエフェクト制作の業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• プランナー・プログラマと連携してゲームデザインに則したエフェクト考案及び制作\n• エフェクト制作(シミュレーション・テクスチャリング・モデリング・セットアップなど)\n• エフェクト制作におけるテクニカルサポート業務\n⭐ 必須条件 ⭐\n• ゲーム開発に限らずプログラミング、アート、ツール開発の分野で3年以上の実務経験があり、技術面での経験の豊富な方\n• DCCスクリプトのツールの作業経験のある方\n👍 歓迎条件 👍\n• Houdini上でVEXやPythonを使用してのアート制作経験がある、もしくはアート制作の効率化を行った事がある方\n• DCCのスクリプトを使用してアート制作経験がある、もしくはアート制作の効率化を行った事がある方\n• UnityやUnrealエンジンなどのゲームミドルウェア上でスクリプトを使用しグラフィックの制作に関連する業務を行った経験のある方\n選考の流れ🈸⚙️😊\n① 書類選考並びにオンライン選考につい: 応募いただいた方全員の履歴書を2週間以内に確認し、あなたのプロフィールが弊社の要件に一致する場合、テストと課題をお送りさせていただきます。その結果をもとに、再度ご連絡を差し上げ、一次面接の日程を調整させていただきます。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を実施します。また、私たちのビジョンや価値観を共有する時間も大切にしています"
   },
   {
-   "id": "204",
+   "id": "202",
    "title": "Lighting Artist",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4016,7 +3978,7 @@
    "desc": "Applicants must be currently residing in Japan and possess valid authorization to work in Japan.\nLighting Creation\n• Create high-quality, visually compelling lighting for environments and cinematics.\n• Produce lighting that aligns with the project’s artistic direction and storytelling, through mood, tone and atmosphere.\n• Develop lighting optimized for real-time game engines.\nCollaboration & Production\n• Work closely with the Art Director to maintain the overall art direction.\n• Collaborate with cross-functional teams throughout the production pipeline to ensure artistic consistency and quality.\n• Participate in reviews, feedback sessions, and iterative development processes.\nTechnical Art & Optimisation\n• Ensure lighting meets performance, memory, and platform-specific requirements across a variety of platforms.\n• Collaborate closely with environment, VFX and technical art teams to inte"
   },
   {
-   "id": "205",
+   "id": "203",
    "title": "ライティングアーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4035,7 +3997,7 @@
    "desc": "※本ポジションは日本国内在住かつ、日本で就労可能な有効な就労資格をお持ちの方を対象としています。\nライティング制作\n• ゲーム環境およびシネマティクス向けに、高品質でビジュアル的に魅力のあるライティングを制作する\n• ムードやトーン、雰囲気を通じて、プロジェクトのアートディレクションやストーリーテリングに沿ったライティングを制作する\n• リアルタイムゲームエンジン向けに最適化されたライティングを制作・実装する\nコラボレーション・制作業務\n• アートディレクターと密接に連携し、プロジェクト全体のアートディレクションを維持する\n• 制作パイプライン全体を通じて、さまざまな職種のチームと協力し、アート面での一貫性と品質を確保する\n• レビュー、フィードバックセッション、および反復的な開発プロセスに積極的に参加する\nテクニカルアート・最適化\n• 複数のプラットフォームにおいて、パフォーマンス、メモリ、および各プラットフォーム固有の要件を満たすライティングを制作・最適化する\n• リアルタイムレンダリングにおけるライティング最適化に関する深い知識を活かし、高品質なビジュアル表現を実現する\n• 技術的制約やエンジンの制限を考慮しながら、一貫した品質基準を維持する\n• 環境アーティスト、VFXアーティスト、テクニカルアーティストと密接に連携し、ライティングをアセットや制作パイプラインへ適切に組み込む\n• クリエイティブおよび技術的なライティング課題の特定・解決を行う\nイノベーション・継続的改善\n• 業界動向や最新技術、ツール、ワークフローに関する知識を継続的にアップデートする\n• パイプラインや制作プロセスの改善提案および効率化に貢献する\n• ゲームアート制作におけるビジュアル品質および革新性の向上に継続的に取り組む\n必須要件\n• 業務上支障のない英語コミュニケーション能力を有する方\n• ゲーム業界におけるライティングアーティストとしての豊富な実務経験を有し、高品質なリアルタイムゲーム向けアセットを示すポートフォリオをお持ちの方\n• ライティング、構図、色彩理論、およびビジュアルストー"
   },
   {
-   "id": "206",
+   "id": "204",
    "title": "Lead Cinematic Artist",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4054,7 +4016,7 @@
    "desc": "Leadership & Team Management\n• Managing dedicated art teams across geographies or studios, emphasizing overall quality, productivity, and continuous team development.\n• Lead and mentor a diverse team of artists, fostering their professional growth and artistic development.\n• Conduct regular performance evaluations, providing constructive feedback and facilitating skill-building opportunities.\n• Identify skill gaps within the team and implement training programs to enhance capabilities and artistic techniques.\nCinematic Creation\n• Create high-quality, visually compelling real-time cinematics.\n• Translate storyboards and scripts into compelling visual sequences\n• Set up cameras, composition, timing and pacing to support storytelling.\n• Develop cinematics optimized for real-time game engines.\n• Troubleshoot and resolve creative and technical challenges\nCollaboration & Production\n• Work clos"
   },
   {
-   "id": "207",
+   "id": "205",
    "title": "Senior Rigger [Rainbow Six]",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -4073,7 +4035,7 @@
    "desc": "Please note: Visa sponsorship is not available for this position. Candidates must possess current eligibility to live and work in the UK in order for their application to be considered.\nAs a Senior Rigger on the Rainbow Six brand, you’ll play a key role in designing and building rigging systems that support the creation of a variety of high-quality assets. Your technical proficiency with character aesthetics will bring immersive, authentic worlds to life. You’re adaptable, thrive on creative challenges, and take pride in shaping the visual identity of realistic AAA games through thoughtful animation systems.\nWorking closely with multidisciplinary team members, you’ll ensure a cohesive visual style across features, with a core focus on gameplay character elements, such as skinning, physics, and modelling. Your ability to translate mock-ups into high-quality integrated visualisations will "
   },
   {
-   "id": "208",
+   "id": "206",
    "title": "Freelance Senior Animator",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4092,7 +4054,7 @@
    "desc": "The role\nAs a Freelance Senior Animator you will be responsible for animating both primary and secondary characters and elements, working efficiently to complete assigned shots to an excellent quality for high end episodic projects and feature films.\nYou will participate in dailies sessions, offering and receiving constructive feedback, and using your ability to analyse and troubleshoot to solve animation related technical challenges.\nKey Skills\n• Strong Knowledge of Maya\n• Thorough understanding of the core animation principles and shot composition.\n• Experience in animating characters, vehicles, props, creatures, and cameras.\n• High level of experience working on High End Film / Episodic TV VFX.\n• Good understanding of a CG Pipeline\nWhat happens next?\nIf you think Outpost sounds like a good fit for you, or you simply want to chat with someone about the role and our culture, get in touc"
   },
   {
-   "id": "209",
+   "id": "207",
    "title": "Lead Lighting Artist Vic/SA/Qld",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4111,7 +4073,7 @@
    "desc": "Leadership & Team Management\n• Managing dedicated art teams across geographies or studios, emphasizing overall quality, productivity, and continuous team development.\n• Lead and mentor a diverse team of lighting artists, fostering their professional growth and artistic development.\n• Conduct regular performance evaluations, providing constructive feedback and facilitating skill-building opportunities.\n• Identify skill gaps within the team and implement training programs to enhance capabilities and artistic techniques.\nLighting Creation\n• Create high-quality, visually compelling lighting for environments and cinematics.\n• Produce lighting that aligns with the project’s artistic direction and storytelling, through mood, tone and atmosphere.\n• Develop lighting optimized for real-time game engines.\nCollaboration and Production\n• Work closely with the Art Director to maintain the overall art "
   },
   {
-   "id": "210",
+   "id": "208",
    "title": "Senior Character Artist Vic/SA/Qld",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4130,7 +4092,7 @@
    "desc": "Character Creation\n• Contributing to the art vision for the Characters\n• Produce assets that align with the project’s artistic direction and technical requirements.\n• Develop polished models, textures, shaders, and materials optimized for real-time game engines.\nCollaboration & Production\n• Work closely with concept artists, designers, animators, and technical artists to translate concepts into final in-game assets.\n• Collaborate with cross-functional teams throughout the production pipeline to ensure artistic consistency and quality.\n• Participate in reviews, feedback sessions, and iterative development processes.\nTechnical Art & Optimisation\n• Ensure assets meet performance, memory, and platform-specific requirements across all gaming platforms.\n• Apply strong understanding of optimisation techniques.\n• Maintain consistency in quality while adhering to technical constraints and engine "
   },
   {
-   "id": "211",
+   "id": "209",
    "title": "Lighting Artist Vic/SA/Qld",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4149,7 +4111,7 @@
    "desc": "Lighting Creation\n• Create high-quality, visually compelling lighting for environments and cinematics.\n• Produce lighting that aligns with the project’s artistic direction and storytelling, through mood, tone and atmosphere.\n• Develop lighting optimized for real-time game engines.\nCollaboration & Production\n• Work closely with the Art Director to maintain the overall art direction.\n• Collaborate with cross-functional teams throughout the production pipeline to ensure artistic consistency and quality.\n• Participate in reviews, feedback sessions, and iterative development processes.\nTechnical Art & Optimisation\n• Ensure lighting meets performance, memory, and platform-specific requirements across a variety of platforms.\n• Collaborate closely with environment, VFX and technical art teams to integrate lighting with assets and pipelines\n• Apply strong understanding of lighting for real-time p"
   },
   {
-   "id": "212",
+   "id": "210",
    "title": "Principal Technical Animator",
    "studio": "2K",
    "industry": "Games",
@@ -4168,7 +4130,7 @@
    "desc": "Job Title\nPrincipal Technical Animator (Gameplay)\nDepartment\nTechnical Art\nLocation(s)\nBrighton, Prague, Brno\nReports To\nAssociate Director Technical Animation\nJob Type (Permanent, fixed term, internship)\nPermanent\nJob Summary\nThe Principal Technical Animator (Gameplay) will help define the technical vision, architectural framework, and long-term strategy for character animation integration across the studio. In this highly influential role, you will champion innovation, driving the adoption of cutting-edge technologies to ensure our games achieve world-class animation quality and responsiveness. You will serve as a technical authority on gameplay animation, solving the studio’s complex R&D challenges while collaborating with design, animation and engineering to establish future-proof pipelines. While not a people manager, you will inspire, mentor, and elevate the technical capabilities "
   },
   {
-   "id": "213",
+   "id": "211",
    "title": "Principal Technical Animator",
    "studio": "Hangar 13",
    "industry": "Games",
@@ -4187,7 +4149,7 @@
    "desc": "Job Title\nPrincipal Technical Animator (Gameplay)\nDepartment\nTechnical Art\nLocation(s)\nBrighton, Prague, Brno\nReports To\nAssociate Director Technical Animation\nJob Type (Permanent, fixed term, internship)\nPermanent\nJob Summary\nThe Principal Technical Animator (Gameplay) will help define the technical vision, architectural framework, and long-term strategy for character animation integration across the studio. In this highly influential role, you will champion innovation, driving the adoption of cutting-edge technologies to ensure our games achieve world-class animation quality and responsiveness. You will serve as a technical authority on gameplay animation, solving the studio’s complex R&D challenges while collaborating with design, animation and engineering to establish future-proof pipelines. While not a people manager, you will inspire, mentor, and elevate the technical capabilities "
   },
   {
-   "id": "214",
+   "id": "212",
    "title": "Senior Technical Artist - Vic/SA/Qld",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4206,7 +4168,7 @@
    "desc": "The role of Senior Technical Artist drives the efficiency of the art production pipeline, acting as the critical bridge between the creative vision of the Art team and the technical constraints of Engineering. This role is responsible for developing internal tools and workflows, creating and optimising complex materials and shaders, and ensuring content meets high visual quality while maintaining performance budgets. The ideal candidate is technically proficient, possesses strong problem-solving and communication skills, and works proactively to research, implement, and document technical solutions across the entire development team.\nKEY RESPONSIBILITIES\nOWNERSHIP & RENDERING\n• Design, implement and maintain complex in-engine materials, shaders, and lighting setups to achieve the game's aesthetic goals while strictly adhering to rendering budgets.\n• Establish and enforce technical specif"
   },
   {
-   "id": "215",
+   "id": "213",
    "title": "[Art Dept.] Technical Art (5년 이상 / 계약직)",
    "studio": "Krafton",
    "industry": "Games",
@@ -4225,7 +4187,7 @@
    "desc": "우리는 게이머의 로망을 실현하기 위해, 누구도 가지 않는 길을 갑니다.\n예상을 뛰어넘는 과감한 상상력과 기술로, 전 세계 팬들이 잊지 못할 세상을 만들기 위해 담대하게 도전하고 개척합니다.\nWe pioneer the path to players' dreams.\nWith bold imagination and breakthrough technology, we create unforgettable worlds for fans across the globe.\n우리 팀(프로젝트)을 소개합니다.\nArt Department 소개\nArt Department는 크래프톤 게임 스튜디오의 아트 프로덕션 전반에 필요한 그래픽 기술과 솔루션을 지원하는 조직입니다. 그래픽 기술과 제작 파이프라인을 기반으로, 게임 개발팀이 빠르고 안정적으로 프로젝트를 시작하고 확장할 수 있도록 지원하며, 크래프톤만의 차별화된 아트 기술 서비스를 제공합니다\nArt Dept는 “Scale-up the Creative”와 “AI-first”라는 회사 방향성 아래, 장인정신에 기반한 높은 퀄리티, 데이터 기반 최적화, 그리고 제작 효율화를 핵심 가치로 삼고 있습니다.\n조직 구성원은 Advanced 그래픽 기술과 최신 트렌드를 선도하며, 전사 스튜디오를 대상으로 최적화된 제작 가이드라인을 제시하는 기술 파트너로서 역할을 수행합니다. 단순한 툴 지원을 넘어, 제작 과정에서 발생하는 기술적 병목을 선제적으로 해결하고, 스튜디오와의 협업(Co-development)을 통해 최상의 개발 경험을 제공합니다.\nArt Department는 경험과 신뢰를 바탕으로 국내외 다양한 스튜디오를 지원하며, 지속적으로 성과를 만들어가고 있습니다. 크래프톤 게임이 높은 그래픽 완성도를 갖추고 성공적으로 시장에 출시될 수 있도록, 함께 성장할 전문가를 기다립니다"
   },
   {
-   "id": "216",
+   "id": "214",
    "title": "Art Director, Clash of Clans",
    "studio": "Supercell",
    "industry": "Games",
@@ -4244,7 +4206,7 @@
    "desc": "[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d542/a1098e0c-ee3b-4eb7-8d2a-166c711f91f2/image.png]\n\n\n\n\n\nCLASH OF CLANS IS ONE OF THE MOST RECOGNISABLE GAMES EVER MADE. WE WANT TO KEEP IT THAT WAY, AND THEN SOME.\n\nClash is growing beyond the game, showing up in trailers, campaigns, toys, and collaborations. The visual identity has to stretch to cover all of it, stay true to what players love, and still feel fresh. We're also modernising how we make things: pipelines are evolving, our content production is scaling, and we're working more closely with external partners than ever before.\n\nWe need someone who can own this at a strategic level. Someone who sets the vision, builds the conditions for great work, and steers the IP with confidence across every surface it touches.\n\n[https://app.ashbyhq.com/api/images/user-content/1246dead-d30e-4c70-a1d3-ef7e5023d5"
   },
   {
-   "id": "217",
+   "id": "215",
    "title": "Technical Artist",
    "studio": "Tripledot Studios",
    "industry": "Games",
@@ -4263,7 +4225,7 @@
    "desc": "Who are we?\nTripledot Studios is one of the largest independent mobile games companies in the world.\nWe are a multi-award-winning organisation, with a global 2,500+ strong team across 12 studios.\nOur expanded portfolio includes some of the biggest titles in mobile gaming, collectively reaching top chart positions around the world and engaging over 25 million daily active users.\nTripledot’s guiding principle is that when people love what they do, what they do will be loved by others.\nWe’re building a company we’re proud of. One filled with driven, incredibly smart and detail-orientated people, who LOVE making games.\nOur ambition is to be the most successful games company in the world, and we’re just getting started.\nThe role is working within our studio: Ludios\nAbout Ludios\nLudios takes its name from the Latin, it means \"The Game People\". Led by Eyal, one of the co-founders of Tripledot S"
   },
   {
-   "id": "218",
+   "id": "216",
    "title": "Senior  Lighting Artist",
    "studio": "Housemarque",
    "industry": "Games",
@@ -4282,7 +4244,7 @@
    "desc": "OUR STUDIO\nAt Housemarque , we believe gameplay always comes first. With technical excellence and compelling narrative, spiced with our trademark neon flair and top-notch audiovisual feedback, we want our players to always feel actively engaged with the worlds we have created for them.\nOur award-winning game Returnal , released on PS5 in 2021, and Saros , released in 2026, embrace all these qualities. THIS is our DNA!\nWe value Nordic work-life balance by growing sustainably and ensuring our employees have the time and means to develop personally and professionally during work time.\nWe were established in 1995 with strong roots in the Finnish demoscene . In June 2021 we joined the PlayStation Studios , after years of partnership.\nIf you wish to join us for our next journey, apply today!\nHousemarque is looking for a talented Lead Lighting Artist to join our team!\nTHE JOB\nAs a Senior Lighti"
   },
   {
-   "id": "219",
+   "id": "217",
    "title": "Principal  Lighting Artist",
    "studio": "Housemarque",
    "industry": "Games",
@@ -4301,7 +4263,7 @@
    "desc": "OUR STUDIO\nAt Housemarque , we believe gameplay always comes first. With technical excellence and compelling narrative, spiced with our trademark neon flair and top-notch audiovisual feedback, we want our players to always feel actively engaged with the worlds we have created for them.\nOur award-winning game Returnal , released on PS5 in 2021, and Saros , released in 2026, embrace all these qualities. THIS is our DNA!\nWe value Nordic work-life balance by growing sustainably and ensuring our employees have the time and means to develop personally and professionally during work time.\nWe were established in 1995 with strong roots in the Finnish demoscene . In June 2021 we joined the PlayStation Studios , after years of partnership.\nIf you wish to join us for our next journey, apply today!\nHousemarque is looking for a talented Principal Lighting Artist to join our team!\nTHE JOB\nAs a Principa"
   },
   {
-   "id": "220",
+   "id": "218",
    "title": "シニア3D キャラクターアーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4320,7 +4282,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるシニア3D キャラクターアーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発における背景デザインや3Dキャラクターモデリングの業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• キャラクターデザイン（人間、クリーチャー、武器など）\n• 3Dキャラクターモデル制作（モデリング、スカルプト、スキニング、セットアップ、他）\n• 3Dキャラクター制作の技術サポート\n🤹 求めるスキル 🤹\n• 3Dキャラクターモデリングの制作工程の中で特化した技術や知識をお持ちの方\n⭐ 必須条件 ⭐\n• ゲーム業界において7年以上のキャラクターモデリングの経験をお持ちの方\n• Maya、Zbrush、Substance Painter、Houdiniなど複数のDCC使用経験をお持ちの方\n• UnityやUnrealエンジンを使用しての背景モデリングの経験をお持ちの方\n• シェーダーやスクリプトの知識を有する方\n• 3DCGのハイエンドグラフィックに関する知識をお持ちの方\n👍 歓迎条件 👍\n• 英語の理解力、英語が必要とされる制作現場においての経験をお持ちの方\n• プロジェクト内のリーダー経験、管理などを行った実績をお持ちの方\n• 外部会社との折衝、管理などの経験をお持ちの方\n• ワールドワイドで3Dモデラーとして活躍したい方\n選考の流れ🈸⚙️😊\n① 書類選考: すべての応募者の履歴書を2週間以内に審査します。プロフィールが要件に合致する場合、その結果に基づいて、初回面接の日程をご連絡いたします。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の"
   },
   {
-   "id": "221",
+   "id": "219",
    "title": "3D キャラクターアーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4339,7 +4301,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わる3D キャラクターアーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発における背景デザインや3Dキャラクターモデリングの業務全般に携わっていただきます。\n具体的な業務は以下のようです。\n• キャラクターデザイン（人間、クリーチャー、武器など）\n• 3Dキャラクターモデル制作（モデリング、スカルプト、スキニング、セットアップ、他）\n• 3Dキャラクター制作の技術サポート\n🤹 求めるスキル 🤹\n• 3Dキャラクターモデリングの制作工程の中で特化した技術や知識をお持ちの方\n⭐ 必須条件 ⭐\n• ゲーム業界において5年以上のキャラクターモデリングの経験をお持ちの方\n• Maya、Zbrush、Substance Painter、Houdiniなど複数のDCC使用経験をお持ちの方\n• UnityやUnrealエンジンを使用しての背景モデリングの経験をお持ちの方\n• シェーダーやスクリプトの知識を有する方\n• 3DCGのハイエンドグラフィックに関する知識をお持ちの方\n👍 歓迎条件 👍\n• 英語の理解力、英語が必要とされる制作現場においての経験をお持ちの方\n• プロジェクト内のリーダー経験、管理などを行った実績をお持ちの方\n• 外部会社との折衝、管理などの経験をお持ちの方\n• ワールドワイドで3Dモデラーとして活躍したい方\n選考の流れ🈸⚙️😊\n① 書類選考: すべての応募者の履歴書を2週間以内に審査します。プロフィールが要件に合致する場合、その結果に基づいて、初回面接の日程をご連絡いたします。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を"
   },
   {
-   "id": "222",
+   "id": "220",
    "title": "ライティングアーティスト",
    "studio": "Keywords Studios",
    "industry": "Games",
@@ -4358,7 +4320,7 @@
    "desc": "Wizcorpでは、次世代型ゲーム機向けのプロジェクトに携わるライティングアーティストを募集しています。あなたのこれまでのご経歴、スキル、経験に応じて、当社のチーム内で最適なポジションをご紹介させていただきます。\n全世界21カ国に拠点を持つ当社グループ会社のアーティストとしてワールドワイドで活躍するチャンスです。　世界各国の様々なスタイルのアートにふれあい、制作に携わる事であなた自身の経験と技術はより一層豊になるでしょう。\n業務内容 🎮📆🕹\nゲーム開発におけるライティング業務全般に携わっていただきます。\n具体的な業務は以下です。\n• プランナー・プログラマ・ディレクターと連携してゲームデザインに則したインゲームでのライトの提案、設定\n• アート面、テクニカル面の両面での提案やサポ－ト\n⭐ 必須条件 ⭐\n• ゲーム開発5年以上の実務経験がある方\n• 社内外問わずコミュニケーションが積極的にとれる方\n• ネイティブレベルで日本語対応が可能な方\n👍 歓迎条件 👍\n• テクニカルに関する知識が豊富な方\n• シネマ、インゲーム共に経験のある方\n• 英語のコミュニケーションに抵抗がない方\n選考の流れ🈸⚙️😊\n① 書類選考並びにオンライン選考につい: 応募いただいた方全員の履歴書を2週間以内に確認し、あなたのプロフィールが弊社の要件に一致する場合、テストと課題をお送りさせていただきます。その結果をもとに、再度ご連絡を差し上げ、一次面接の日程を調整させていただきます。\n② 面接: お人柄、情熱、スキル、そして私たちの仕事への関心を評価するため、3回の面接を実施します。また、私たちのビジョンや価値観を共有する時間も大切にしています。私たちがあなたを面接するのと同じように、あなたも私たちを面接していると考えているからです。\n③ リファレンスチェック: あなたの経験や働き方をより深く理解するため、前職の雇用主または専門的な関係者にリファレンスチェックを実施します。\n④ 内定: 最終面接後、2週間以内に最終決定を行い、採用となった場合は詳細な内定通知をお送りします。\n入社プロセス"
   },
   {
-   "id": "223",
+   "id": "221",
    "title": "Gameplay Animation Director - BGE2 - M/F/NB",
    "studio": "Ubisoft",
    "industry": "Games",
@@ -4377,7 +4339,7 @@
    "desc": "Beyond Good & Evil 2 is an action-adventure open world game set in a captivating space opera universe and the direct prequel to the 2003 cult classic. Based on a breakthrough technology driven by the proprietary Voyager engine, Beyond Good & Evil 2 aims to offer a seamless experience of exploration and space piracy across a solar system full of exotic locations, colorful characters and mysteries to uncover, solo or with friends. So, if you are ready for an adventure like no other, come join forces with us to build System 3!\nWe are looking for our future Gameplay Animation Director who will define and embody the project’s gameplay animation vision.\nWhat you will do\nYou will work in collaboration with Creative Director Fawzi Mesmar and the other project directors.\nYou will contribute to both vision and production.\nResponsibilities\nVision & Artistic Direction\nYou set the course.\n• Develop t"
   },
   {
-   "id": "224",
+   "id": "222",
    "title": "Freelance Senior MMRA Artist",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4396,7 +4358,7 @@
    "desc": "The role\nAs a Senior Matchmove and RotoAnim Artist we require experience, familiarisation with both spherical and anamorphic workflows. You are expected to have some basic knowledge of layout tasks as well as photogrammetry, surveying and aligning to 3D environments and/or LIDAR scans also roto-animate a variety of characters and/or objects that match the film backplates for various film projects and maintain consistent shot quality.\nKey skills\n• Strong software knowledge in 3DEqualizer, Maya, and basic proficiency in Nuke.\n• Solid understanding of various lenses and experience in solving lens grids for accurate distortion profiles.\n• Skilled in creating proxy geometry and master proxies in the absence of LIDAR or scan data.\n• Well-versed in both spherical and anamorphic workflows, including analysis of lens grids to generate undistorted plates.\n• Understanding of body mechanics and moti"
   },
   {
-   "id": "225",
+   "id": "223",
    "title": "FX Supervisor",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4415,7 +4377,7 @@
    "desc": "The role\nAs an FX Supervisor, you’ll lead and inspire our FX team in Mumbai, driving the creative and technical delivery of complex effects across film and episodic projects. You’ll collaborate closely with the VFX and CG Supervisors, Producers, and other department leads to define the FX vision, plan production needs, and ensure seamless integration across 2D and 3D.\nYou’ll guide artists in creating high-quality simulations - from fire, smoke, water, and magical effects to large-scale destruction - ensuring work meets both artistic goals and technical requirements. Leveraging your deep knowledge of Houdini and related tools, you’ll troubleshoot challenges, optimize workflows, and enhance efficiency through collaboration with Pipeline and R&D.\nAs a department leader, you’ll mentor artists, foster an inclusive and creative environment, and help shape the studio’s FX standards through feed"
   },
   {
-   "id": "226",
+   "id": "224",
    "title": "Manager, VFX Art - Teamfight Tactics",
    "studio": "Riot Games",
    "industry": "Games",
@@ -4434,7 +4396,7 @@
    "desc": "Established in 2020, Riot Singapore is a game development studio focused on delivering great experiences to our players. We partner with our LA headquarters on game development for League of Legends, Teamfight Tactics, Legends of Runeterra, VALORANT and 2XKO. Riot Singapore is seeking talented, passionate Rioters with backgrounds in all areas of game development to build games that make it better to be a player.\nWe’re focused on working together to promote individual autonomy, ownership, collaboration, and inclusivity, so every Rioter can be their best while we boldly pursue games.\nThat's where you come in.\nAs a VFX Lead on the Cosmetics Team for Teamfight Tactics , you will channel your knowledge of color and light to explore and produce the best player value for Teamfight Tactics players.\nYou’ll guide the exploration and execution of the VFX. In addition to providing clear direction, y"
   },
   {
-   "id": "227",
+   "id": "225",
    "title": "CG Supervisor",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4453,7 +4415,7 @@
    "desc": "The role\nOutpost VFX are looking for a CG Supervisor to lead projects and champion collaboration between the 3D and 2D departments. You'll work closely with the VFX Supervisor, VFX Producer, and the 3D team to understand and communicate creative and technical goals, for exceptional results.\nLeading our talented 3D artist teams to meet project briefs within agreed schedules, promptly addressing scheduling challenges to support production. During the bidding process, provide precise advice on time, talent, and technology requirements. Support the Head of Production in artist performance evaluations and actively participate in relevant daily sessions, exemplifying Outpost's culture of professionalism and high-quality creative reviews.\nEmploying your knowledge of the workflow and pipeline to support the team and bridge the gap between technology and artistry. Share insights with the tech tea"
   },
   {
-   "id": "228",
+   "id": "226",
    "title": "Freelance Senior Modeller",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4472,7 +4434,7 @@
    "desc": "The role\nAs a Freelance Senior VFX Modeller, you will play a crucial role in bringing visual effects to life in film and television projects. Your exceptional modelling skills will contribute to the creation of stunning and realistic 3D assets that enhance the overall visual quality of our productions.\nYou will participate in dailies sessions, offering and receiving constructive feedback, and using your ability to analyse and troubleshoot to solve modelling related technical challenges.\nKey Skills\n• Ability to create high-quality 3D models based on concept art, references, and photogrammetry scans.\n• Maintain clean and efficient topology suitable for animation, rigging, and rendering.\n• Ensure models meet the technical requirements of the pipeline, including UV mapping and subdivision.\n• Strong knowledge of Maya, ZBrush, and Reality Capture; experience with Houdini is a plus.\n• Expertise"
   },
   {
-   "id": "229",
+   "id": "227",
    "title": "Freelance Senior Texturing and LookDev Artist",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4491,7 +4453,7 @@
    "desc": "The role\nWe are seeking a talented and experienced Senior texture and lookdev artist to join our team on Freelance basis. As a Senior artist, you will play a crucial role in bringing visual effects to life in film and television projects. Your exceptional skills will contribute to the creation of stunning and realistic 3D assets that enhance the overall visual quality of our productions.\nKey skills:\n• Expertise in creating high-quality textures and shaders for assets based on concept art, reference images, and photogrammetry scans.\n• Ability to develop both procedural and hand-painted textures for various surfaces, ensuring realism and artistic appeal.\n• Strong knowledge of Mari, Substance Painter, Photoshop, Houdini, and Maya with Arnold renderer.\n• Proficiency in UV layout, procedural texturing, resolution management, and shader creation, ensuring textures are optimized for rendering e"
   },
   {
-   "id": "230",
+   "id": "228",
    "title": "Freelance Senior FX Artist",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4510,7 +4472,7 @@
    "desc": "As a Freelance Senior FX Artist, you'll be creating a lot of movie magic such as fire, fluids, atmosphere, and explosions in hyper-real environments for exciting projects! Creating tools and aiding more junior artists in their development is a huge bonus too!\nKey skills\n• Extensive experience using Houdini for creating high-end visual effects.\n• Proven expertise in crafting realistic water simulations and fluid dynamics, especially with FLIP simulations\n• Proficiency in producing a wide range of FX, including fire, smoke, explosions, and atmospheric effects\n• Strong problem-solving abilities for optimizing and troubleshooting FX scenes; knowledge of VEX and Python is a plus\n• Excellent communication skills to collaborate effectively with Supervisors and team members, ensuring efficient workflow and - timely project completion.\nWhat happens next?\nIf you think Outpost sounds like a good fi"
   },
   {
-   "id": "231",
+   "id": "229",
    "title": "Freelance Senior Layout Artist",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4529,7 +4491,7 @@
    "desc": "The role\nAs a Senior Layout Artist, you'll handle both pre-viz and post-viz of shots, elevating storytelling through thoughtful camera work, character blocking, and a strong grasp of composition and staging. You'll help define the visual language of each sequence, ensuring consistency and cinematic flow across shots.\nKey skills\n• Proficiency in Maya ( Experience working within Houdini-based pipelines is an added advantage.)\n• Strong visual storytelling, composition, and layout skills\n• The artist should have prior experience in Camera Tracking with a strong understanding of Matchmove principles.\n• Capable of handling retimes, re-racks, and repo shots as required by the sequence or editorial changes.\n• Set up full CG shots, camera takeover shots and sequences based on storyboards or previs, ensuring strong cinematic flow and visual continuity.\n• Maintain spatial continuity, scale, and per"
   },
   {
-   "id": "232",
+   "id": "230",
    "title": "Freelance Senior Roto Artist",
    "studio": "Outpost VFX",
    "industry": "Film & TV",
@@ -4548,7 +4510,7 @@
    "desc": "The role\nSenior Roto Artists are responsible for creating high quality perfect mattes and articulate mattes to help Paint Artists and Compositors to integrate seamlessly all elements of a shot to the highest level of VFX photo-realism.\nKey skills\n• Create roto mattes for Composite/paint dept to use with an understanding of how the mattes will be used.\n• Handle complex shots, with elements in multiple layers, extensive motion blur and focus pulls.\n• 2D Tracking, camera tracking and planar tracking in both Silhouette and Nuke\n• Take ownership and responsibility of the roto task, actively engaging in problem-solving to address potential issues.\n• Previous experience in rotoscoping using Silhouette or Nuke.\n• Understand feedback given by lead or supervisors.\n• Work with the team, within the studio and globally.\n• Desire to learn and mentor junior artists.\nWhat happens next?\nIf you think Outp"
   },
   {
-   "id": "233",
+   "id": "231",
    "title": "VFX Artist – Open Application | Artiste spécialiste des effets visuels - candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4567,7 +4529,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in visual effects. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs a VFX Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating dynamic, stunning visual effects that enhance the player experience and bring magical, environmental, and cinematic moments to life.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please continue to check our Careers page regularly for any new positions that m"
   },
   {
-   "id": "234",
+   "id": "232",
    "title": "Technical Artist – Open Application | Artiste technique - candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4586,7 +4548,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in technical art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs a Technical Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve bridging the gap between art and technology, ensuring art assets are optimized, Building efficient tools and pipelines for our Art teams, workflows are efficient, and technical challenges are solved creatively.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please"
   },
   {
-   "id": "235",
+   "id": "233",
    "title": "Technical Animator or Rigger – Open Application | Animateur technique ou de squelettage - candidature ouverte",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4605,7 +4567,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in technical animation or rigging. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs a Technical Animator or Rigger in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating and maintaining animation rigs, supporting the animation pipeline, building animation tools and logic in-engine and optimizing animations to ensure smooth and realistic character movement.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the "
   },
   {
-   "id": "236",
+   "id": "234",
    "title": "Lighting Artist – Open Application | Artiste spécialiste de l'éclairage - candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4624,7 +4586,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in lighting art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs a Lighting Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve creating lighting that enhances atmosphere, storytelling, and player engagement while ensuring visual consistency across environments.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please continue to check our Careers page regularly for any new positions that match"
   },
   {
-   "id": "237",
+   "id": "235",
    "title": "Environment Artist – Open Application | Artiste de l'environnement- candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4643,7 +4605,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in environment art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs an Environment Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve crafting immersive and detailed worlds through modular assets, terrain work, props, and scene composition to bring our environments to life.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please continue to check our Careers page regularly for any new positio"
   },
   {
-   "id": "238",
+   "id": "236",
    "title": "Cinematic Artist – Open Application | Artiste cinématique - candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4662,7 +4624,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in cinematic art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs a Cinematic Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve crafting high-quality cinematic sequences that blend storytelling, animation, lighting, and camera work to elevate the player experience.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please continue to check our Careers page regularly for any new positions that "
   },
   {
-   "id": "239",
+   "id": "237",
    "title": "Character Artist – Open Application | Artiste spécialiste des personnages - candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4681,7 +4643,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in character art. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs a Character Artist in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve close collaboration with art and design teams to create detailed, visually striking, and lore-driven characters for our games.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please continue to check our Careers page regularly for any new positions that match your "
   },
   {
-   "id": "240",
+   "id": "238",
    "title": "Animator – Open Application | Animateur - candidature libre",
    "studio": "Larian Studios",
    "industry": "Games",
@@ -4700,7 +4662,7 @@
    "desc": "(Version française ci-dessous)\n \nThank you for your interest in a career at Larian Studios!\n \nWe’re always looking to connect with talented and passionate developers — especially those with expertise in animation. While we may not have an immediate opening at this time, by applying to this listing, you're expressing your interest in being considered for future opportunities at Larian Studios.\n \nAs an Animator in our open application, you may be contacted when a role opens up that aligns with your skills and experience. These roles typically involve close collaboration with our core teams to create fluid and expressive animations, both cinematic and gameplay-driven, that bring our characters and creatures to life.\n \nWe encourage you to use this opportunity to tell us about yourself — your background and skill!\n \nIn the meantime, please continue to check our Careers page regularly for any "
   },
   {
-   "id": "241",
+   "id": "239",
    "title": "Lead Lighting Artist",
    "studio": "Housemarque",
    "industry": "Games",
@@ -4815,7 +4777,7 @@
    "name": "Scopely",
    "kind": "studio",
    "ok": true,
-   "total": 154,
+   "total": 155,
    "art": 10
   },
   {
@@ -4843,7 +4805,7 @@
    "name": "Krafton",
    "kind": "studio",
    "ok": true,
-   "total": 65,
+   "total": 60,
    "art": 3
   },
   {
@@ -4934,7 +4896,7 @@
    "name": "Rodeo FX",
    "kind": "studio",
    "ok": true,
-   "total": 53,
+   "total": 54,
    "art": 22
   },
   {
@@ -4955,7 +4917,7 @@
    "name": "JobsPipe",
    "kind": "board",
    "ok": true,
-   "total": 2,
+   "total": 0,
    "art": 0
   },
   {
